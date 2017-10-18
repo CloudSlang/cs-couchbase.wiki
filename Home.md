@@ -4,7 +4,7 @@ This repository contains ready-made CloudSlang @Actions, flows, operations and t
 
 Table of contents:
 * [About](about)
-* [Content structure](structure)
+* [Content structure](content)
 * [Usage information](usage)
 * [Contributing guide](contributing)
 
