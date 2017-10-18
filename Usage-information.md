@@ -8,7 +8,7 @@ Pre-requisites: JAVA JRE >=7
 4. Run the executable :
   - For Windows : `cslang.bat`
   - For Linux : `bash cslang`
-5. Run a simple get design docs info operation: `run --f ../slang/io/cloudslang/content/couchbase/views/get_design_docs_info.sl --i endpoint=couchbase_IP,username=couchbase_USERNAME,password=couchbase_PASSWORD,bucket_name=couchbase_BUCKET_NAME
+5. Run a simple get design docs info operation: `run --f ../slang/io/cloudslang/content/couchbase/views/get_design_docs_info.sl --i endpoint=couchbase_IP,username=couchbase_USERNAME,password=couchbase_PASSWORD,bucket_name=couchbase_BUCKET_NAME`
 
 Command line arguments in the above example:
 
