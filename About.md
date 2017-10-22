@@ -5,3 +5,5 @@ purpose-built indexers for fast queries and a query engine for executing SQL-lik
 For mobile and Internet of Things environments Couchbase Lite runs natively on-device and 
 manages synchronization to Couchbase Server.
 ```
+
+For more information visit: https://developer.couchbase.com/documentation/server/current/introduction/intro.html
